@@ -17,8 +17,9 @@
   It is not linked from anywhere on the site and search engines
   are told to skip it. Please don't add a link to it.
 
-  TO ADD SAWYER'S VIDEO: paste its YouTube or Vimeo link into
-  VIDEO_LINK in the <script> at the bottom of this file.
+  RIGHT NOW it plays the Sawyer and Finnley intro video
+  (../sawyer-intro.mp4). TO SWAP IN A NEW VIDEO: paste its YouTube
+  or Vimeo link into VIDEO_LINK in the <script> at the bottom.
   (Upload to YouTube as "Unlisted" so it stays off search.)
   ============================================================
 */
@@ -49,7 +50,8 @@ a{color:inherit}
 .video.tall{max-width:380px}
 .frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--forest);box-shadow:0 18px 40px rgba(30,44,33,.22)}
 .video.tall .frame{aspect-ratio:9/16}
-.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.frame iframe,.frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.frame video{object-fit:cover;background:var(--forest)}
 .soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.5rem;text-align:center;color:var(--cream)}
 .soon .seal{width:4.5rem;aspect-ratio:1;border-radius:50%;background:var(--kraft);display:grid;place-items:center;color:#3A2A18;font-family:"Young Serif",Georgia,serif;font-size:.8rem;line-height:1.1;box-shadow:inset 0 0 0 3px rgba(58,42,24,.25)}
 .soon h2{font-size:clamp(1.4rem,4.5vw,2rem);color:var(--cream)}
@@ -78,13 +80,12 @@ footer p{margin:.5rem 0 0}footer a{font-weight:700}
     <p class="lede">You found the code on Sawyer's card! This little corner of our website is only for the families who get our letters.</p>
   </header>
 
-  <section class="video" id="video" aria-label="Sawyer's video message">
+  <section class="video tall" id="video" aria-label="Sawyer's video message">
     <div class="frame" id="frame">
-      <div class="soon" id="soon">
-        <span class="seal">From<br>the Silo</span>
-        <h2>Sawyer's video is on its way</h2>
-        <p>He's getting ready to film it now. Check back soon, and keep his card handy.</p>
-      </div>
+      <video controls playsinline preload="metadata" poster="../sawyer-intro-poster-2.jpg" width="540" height="960">
+        <source src="../sawyer-intro.mp4" type="video/mp4">
+        Your browser can't play this video.
+      </video>
     </div>
   </section>
 
@@ -106,6 +107,7 @@ footer p{margin:.5rem 0 0}footer a{font-weight:700}
 /* ---------- EDIT THESE ---------- */
 var VIDEO_LINK = "";        // paste Sawyer's YouTube or Vimeo link between the quotes
 var VIDEO_IS_TALL = false;  // change to true if he was filmed with the phone held upright
+/* Until a link is pasted above, the page plays the Sawyer and Finnley intro video. */
 /* -------------------------------- */
 
 (function(){
@@ -128,7 +130,7 @@ var VIDEO_IS_TALL = false;  // change to true if he was filmed with the phone he
   var frame = document.getElementById("frame");
   frame.innerHTML = "";
   frame.appendChild(f);
-  if (VIDEO_IS_TALL) document.getElementById("video").className = "video tall";
+  document.getElementById("video").className = VIDEO_IS_TALL ? "video tall" : "video";
 })();
 </script>
 </body>
