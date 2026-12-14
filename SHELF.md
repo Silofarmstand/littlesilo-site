@@ -50,3 +50,12 @@ October Cookie of the Month section (removed Nov 9):
     </div>
   </section>
 ```
+
+Thanksgiving 2026, taken off Dec 11, 2026 (saved for next year; poster photo happy-thanksgiving-2026.jpg is still in the folder). It went at the top of `<main>`, and the note went under Hours:
+```html
+  <aside class="holiday-poster" aria-label="Happy Thanksgiving">
+    <a href="happy-thanksgiving-2026.jpg"><img src="happy-thanksgiving-2026.jpg" width="1024" height="1536" alt="Happy Thanksgiving from Little Silo Flower Farm &amp; Farmstand. From our family to yours: We are so thankful for each and every one of you who has supported our little farmstand. Every visit, every order and every kind word has been a blessing to our family. Closed for Thanksgiving: we&rsquo;re taking this holiday weekend to spend time together with our family. &ldquo;Give thanks to the Lord, for he is good; his love endures forever.&rdquo; Psalm 107:1. We&rsquo;ll be open again Friday, Saturday &amp; Sunday, December 4, 5 &amp; 6. With grateful hearts, The Little Silo Family."></a>
+  </aside>
+
+        <p><strong>Thanksgiving:</strong> closed Thanksgiving weekend to spend time with family. Open again Friday, Saturday &amp; Sunday, December 4, 5 &amp; 6.</p>
+```
