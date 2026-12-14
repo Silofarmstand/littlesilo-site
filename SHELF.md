@@ -5,6 +5,9 @@ They are saved in index.html in the `SHELF` list. To bring one back, move it int
 
 | Item | Price | Photo |
 |---|---|---|
+| Sourdough oatmeal cream pie (taken off Dec 14, 2026) | $4 | oatmealpie.jpg |
+| Sourdough brown butter white chocolate cranberry cookie (taken off Dec 14, 2026) | $4 | (no photo yet) |
+| Stuffed pecan pie cookie (taken off Dec 14, 2026) | $4 | (no photo yet) |
 | Honey oat sourdough loaf | $15 | honeyoat.jpg |
 | Rosemary roasted garlic sourdough loaf | $15 | loaves3.jpg |
 | Mini-Sourdough flight (4 mini loaves) | $20 | flight.jpg |
