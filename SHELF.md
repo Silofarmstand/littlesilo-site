@@ -5,6 +5,7 @@ They are saved in index.html in the `SHELF` list. To bring one back, move it int
 
 | Item | Price | Photo |
 |---|---|---|
+| Sourdough bagels, 6-pack, usually Saturdays and Sundays (taken off Dec 14, 2026; back in January). Weekly list had its own "Bagels" group with that note. | $12 | bagels.jpg |
 | Classic white loaf, made with sourdough starter (taken off Dec 14, 2026; back after Christmas) | $8 | whiteloaf.jpg |
 | Sourdough oatmeal cream pie (taken off Dec 14, 2026) | $4 | oatmealpie.jpg |
 | Sourdough brown butter white chocolate cranberry cookie (taken off Dec 14, 2026) | $4 | (no photo yet) |
@@ -27,6 +28,7 @@ They are saved in index.html in the `SHELF` list. To bring one back, move it int
 
 Gallery photos taken down (photo files are still in the folder):
 
+- <figure><img src="bagels.jpg" alt="A stack of golden sourdough bagels on a wooden board" loading="lazy"><figcaption>Sourdough bagels, 6 for $12, usually Saturdays and Sundays</figcaption></figure>
 - <figure><img src="milled.jpg" alt="Loaves of fresh-milled organic bread, one sliced on a wooden board" loading="lazy"><figcaption>Fresh-milled organic bread, special order</figcaption></figure>
 - <figure><img src="dinnerrolls.jpg" alt="A dozen golden sourdough dinner rolls in a bag with a Little Silo Flower Farm label" loading="lazy"><figcaption>New! Sourdough dinner rolls, $12 a dozen</figcaption></figure>
 - <figure><img src="cookiecake-box.jpg" alt="Hello Fall sourdough mini chocolate chip cookie cakes in kraft boxes with buttercream icing, Fall sprinkles and gingham ribbon" loading="lazy"><figcaption>Hello Fall: sourdough mini chocolate chip cookie cake with buttercream icing, through October</figcaption></figure>
