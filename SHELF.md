@@ -11,7 +11,6 @@ They are saved in index.html in the `SHELF` list. To bring one back, move it int
 | Honey oat sourdough loaf | $15 | honeyoat.jpg |
 | Rosemary roasted garlic sourdough loaf | $15 | loaves3.jpg |
 | Mini-Sourdough flight (4 mini loaves) | $20 | flight.jpg |
-| Brown butter bourbon pecan chocolate chip cookie | $4 | pecan.jpg |
 | Stuffed S'mores cookie (new!) | $4 | smores.jpg |
 | Sourdough white chocolate macadamia nut cookie (new!) | $4 | macadamia.jpg |
 | Farm fresh eggs, dozen (when available) | $5 | eggs.jpg |
