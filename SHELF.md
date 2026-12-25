@@ -64,3 +64,35 @@ Thanksgiving 2026, taken off Dec 11, 2026 (saved for next year; poster photo hap
 
         <p><strong>Thanksgiving:</strong> closed Thanksgiving weekend to spend time with family. Open again Friday, Saturday &amp; Sunday, December 4, 5 &amp; 6.</p>
 ```
+
+## Taken off Dec 25, 2026 (lighter menu for Dec 31 to Jan 2)
+
+Order menu items moved to `SHELF` in index.html:
+
+| Item | Price |
+|---|---|
+| Mini-Sourdough flight box (4 mini loaves) | $20 |
+| Sourdough dinner rolls, 6-pack | $6 |
+| Sourdough dinner rolls, 1 dozen | $12 |
+| Sourdough sugar cookie sweet roll (new!), packaged individually | $6 |
+| Brown butter bourbon pecan chocolate chip cookie | $4 |
+| Sourdough brown butter chocolate chip orange cookie (new!) | $4 |
+| Double chocolate peppermint sourdough cookie (cookie of the month) | $4 |
+| Christmas cookie decorating kit, 6-pack | $12 |
+| Christmas cookie decorating kit, 12-pack | $24 |
+
+Biscoff cookie came back on the menu.
+
+Hidden in index.html (remove `hidden` to bring back): Christmas poster, `december-special`, `special` (special orders and soup bowls), and the gallery photos for the sweet roll, cookie kit, orange cookie, dinner rolls and soup bowls.
+
+Removed or reworded text, to restore after Jan 2:
+```html
+<a class="btn alt" href="#special">Special orders</a>   (hero buttons, after Pre-order)
+<h2>At the Silo this week</h2>
+<li class="grp"><h3>Cookies &amp; sweets</h3><div class="opts"><ul class="opts"><li><span><strong>Cookie of the month:</strong> Double chocolate peppermint sourdough cookie</span><em>$4</em></li><li><span>Sourdough brown butter chocolate chip</span><em>$4</em></li><li><span>Brown butter bourbon pecan chocolate chip</span><em>$4</em></li><li><span>Sourdough brown butter chocolate chip orange (new!)</span><em>$4</em></li><li><span>Sourdough cinnamon rolls, 2-pack</span><em>$8</em></li><li><span>Sourdough sugar cookie sweet roll (new!), packaged individually</span><em>$6</em></li></ul><p class="onote">Regular cookies are $4 each, or $3.75 each when you get 5 or more. Specialty cookies are not included in that price.</p></div></li>
+<p class="deadline"><strong>Pre-orders need to be in by Tuesday at the latest for pickup on Friday, Saturday or Sunday.</strong> Need it sooner? Text us at <a href="sms:+12085205810">208-520-5810</a> and we'll see what we can do.</p>
+<option>Friday</option><option>Saturday</option><option>Sunday</option>
+FAQ "Can I pre-order?" (page and top-of-file data): Yes! Get your order in by Tuesday for pickup that Friday, Saturday or Sunday. Need it sooner? Text us at 208-520-5810 and we'll see what we can do.
+Note above menu: Cookies are $4 each, or $3.75 each when you buy 5 or more.
+```
+Also remove after Jan 2: the holiday banner, the "Holiday schedule" line under Hours, `specialOpeningHoursSpecification`, and `ORDERS_OPEN`.
